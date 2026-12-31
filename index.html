@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قهوة سعودية على سطح القمر</title>
+<meta name="description" content="مجلس قمري فاخر يشرح القهوة السعودية ومكوناتها وطقوس ضيافتها وطريقة تحضيرها">
+<style>
+@font-face{font-family:'Thmanyah';src:local('Thmanyah'),local('ثمانية');font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#070812;color:#f3ead8;font-family:'Thmanyah','IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:15px;line-height:1.9;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(2px 2px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 82% 12%,#ffe9b0 50%,transparent 51%),radial-gradient(1.5px 1.5px at 68% 38%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 28% 62%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 92% 72%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 45% 88%,#ffe9b0 50%,transparent 51%),radial-gradient(900px 500px at 80% -10%,#2b2a55,transparent),linear-gradient(#070812,#0d0b1e 55%,#171126);z-index:-1}
+a{color:#e8c476}header{position:sticky;top:0;background:rgba(7,8,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid #c9a45c44;padding:10px 5%;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;z-index:5}
+header b{color:#e8c476}nav a{margin-inline-start:16px;text-decoration:none;font-size:13px}
+main{max-width:1080px;margin:auto;padding:0 20px 40px}
+.hero{text-align:center;padding:72px 10px 46px;position:relative}
+.moon{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;background:radial-gradient(circle at 35% 32%,#fff8e6,#e9dfc8 55%,#b9ac8f);box-shadow:0 0 70px #f5e3b366,inset -18px -12px 35px #0003;position:relative}
+.moon::after{content:'';position:absolute;width:28px;height:28px;border-radius:50%;background:#00000014;top:38px;right:34px;box-shadow:44px 34px 0 -6px #00000012,-8px 62px 0 -9px #00000010}
+h1{font-size:clamp(32px,6vw,58px);line-height:1.35;margin:8px 0;color:#fff3d6}h2{font-size:27px;color:#e8c476;margin:0 0 14px}h3{color:#ffe9b0;margin:6px 0}
+.lead{max-width:720px;margin:auto;color:#d8cfba}.eyebrow{color:#c9a45c;letter-spacing:1px;font-size:13px}
+.btn{background:linear-gradient(135deg,#e8c476,#b98a3e);color:#241a08;border:0;border-radius:999px;padding:12px 28px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 8px 24px #c9a45c44}.btn:hover{filter:brightness(1.08)}
+section{background:linear-gradient(160deg,#ffffff10,#ffffff05);border:1px solid #c9a45c33;border-radius:22px;padding:30px;margin:26px 0;box-shadow:0 18px 45px #0006}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}.card{background:#0b0a1acc;border:1px solid #ffffff18;border-radius:16px;padding:18px}.icon{font-size:30px}
+.finjan-wrap{text-align:center}.finjan{width:130px;height:92px;margin:24px auto 8px;position:relative;background:linear-gradient(#fff8ec,#e7dcc4);clip-path:polygon(4% 0,96% 0,78% 88%,62% 100%,38% 100%,22% 88%);overflow:hidden}
+.coffee{position:absolute;bottom:0;left:0;right:0;height:0;background:linear-gradient(#d9a84e,#8a5a1d);transition:height .8s}.rim{width:132px;height:14px;border:3px solid #c9a45c;border-radius:50%;margin:18px auto -32px;position:relative;z-index:2;background:#1a1633}
+.shake{animation:shake .55s ease}@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg) translateX(-5px)}55%{transform:rotate(7deg) translateX(5px)}80%{transform:rotate(-4deg)}}
+input[type=range]{width:min(460px,90%);accent-color:#e8c476}.meter{height:14px;background:#ffffff1a;border-radius:99px;overflow:hidden;max-width:520px;margin:12px auto}.meter i{display:block;height:100%;width:35%;background:linear-gradient(90deg,#e8c476,#7a4416);transition:width .4s}
+ol li{margin:10px 0}.quiz label{display:block;background:#0b0a1a;border:1px solid #ffffff1c;border-radius:12px;padding:9px 14px;margin:8px 0;cursor:pointer}.result{font-weight:700;color:#ffe9b0;min-height:28px}
+.ground{text-align:center;color:#9d937e;font-size:13px}.ground::before{content:'◠ ◡ ◠ ◡ ◠';display:block;color:#6f6a86;letter-spacing:18px;font-size:22px}
+footer{text-align:center;padding:18px 10px 10px;color:#8f8672;font-size:11px;border-top:1px solid #ffffff14}
+@media(max-width:600px){section{padding:22px 16px}nav a{margin-inline-start:9px}}
+</style>
+</head>
+<body>
+<header><b>قهوة سعودية على سطح القمر</b><nav><a href="#about">ما هي؟</a><a href="#ingredients">المكونات</a><a href="#rituals">الطقوس</a><a href="#regions">المناطق</a><a href="#brew">التحضير</a><a href="#quiz">الاختبار</a></nav></header>
+<main>
+<div class="hero"><div class="moon" aria-hidden="true"></div><p class="eyebrow">مجلسٌ قمريٌّ فاخر · بلا موسيقى · ضيافةٌ تليق بالنجوم</p><h1>قهوة سعودية<br>على سطح القمر</h1><p class="lead">في سكون القمر، تُصبّ القهوة السعودية كما تُصبّ في المجالس: بهدوء، وكرم، وفنجانٍ لا يمتلئ إلا بمقدار الترحيب. هنا نتعرّف على قهوتنا، مكوناتها، وطقوسها، وطريقة تحضيرها خطوةً بخطوة.</p><p><button class="btn" id="pourBtn">صبّ فنجانك على القمر</button></p><div class="finjan-wrap"><div class="rim"></div><div class="finjan" id="finjan"><div class="coffee" id="coffee"></div></div><p id="pourMsg" class="result">الفنجان بانتظار أول صبّة…</p></div></div>
+<section id="about"><h2>ما القهوة السعودية؟</h2><p>القهوة السعودية مشروب الضيافة الأول، تُقدَّم في المجالس والمناسبات علامةً على الترحيب والكرم. لونها ذهبيٌّ فاتح يميل إلى الأشقر، لأن حبوبها تُحمَّص تحميصًا خفيفًا، وتُنكَّه بالهيل والزعفران والبهارات، وتُقدَّم عادةً مع التمر ليُوازن حلاوته مرارتها الخفيفة. وقد أُدرجت القهوة العربية ضمن قائمة اليونسكو للتراث الثقافي غير المادي، فهي ليست مشروبًا فحسب، بل طقسٌ اجتماعيٌّ كامل.</p></section>
+<section id="ingredients"><h2>المكونات الخمسة</h2><div class="grid">
+<div class="card"><div class="icon">🫘</div><h3>حبوب البن</h3><p>بنٌّ عربي يُحمَّص خفيفًا حتى يبقى لونه ذهبيًّا، ثم يُطحن طحنًا خشنًا نسبيًّا.</p></div>
+<div class="card"><div class="icon">🌿</div><h3>الهيل</h3><p>روح القهوة السعودية ونكهتها الأشهر؛ يُضاف مطحونًا أو مهروسًا بسخاء.</p></div>
+<div class="card"><div class="icon">✨</div><h3>الزعفران</h3><p>يمنح القهوة لونها الذهبي المشرق ورائحةً فاخرة، ويُضاف منه القليل.</p></div>
+<div class="card"><div class="icon">🧂</div><h3>البهارات</h3><p>كالقرنفل والزنجبيل والمسمار أحيانًا، بلمساتٍ خفيفة تختلف من بيتٍ لآخر.</p></div>
+<div class="card"><div class="icon">🌴</div><h3>التمر</h3><p>رفيق الفنجان الدائم؛ يُقدَّم بجانب القهوة قبلها أو معها.</p></div>
+</div></section>
+<section id="rituals"><h2>طقوس الضيافة</h2><div class="grid">
+<div class="card"><h3>الصبّ باليمين</h3><p>يمسك المُضيف الدلّة بيده اليسرى ويقدّم الفنجان باليمنى، ويبدأ بالأكبر سنًّا أو الأعلى مقامًا ثم يدور على الحاضرين.</p></div>
+<div class="card"><h3>ثلث الفنجان</h3><p>لا يُملأ الفنجان؛ يُصبّ فيه نحو الثلث فقط، فالامتلاء قد يُفهم رغبةً في انصراف الضيف.</p></div>
+<div class="card"><h3>هزّ الفنجان</h3><p>إذا اكتفى الضيف هزّ الفنجان هزّةً خفيفة بيده، فيفهم المُضيف أنه لا يريد المزيد دون أن ينطق.</p></div>
+<div class="card"><h3>«دايم»</h3><p>حين يُعاد الفنجان يقول الضيف «دايم»، أي دام عزّكم وكرمكم، فيردّ المُضيف: «دايم عزّك».</p></div>
+</div><div class="finjan-wrap"><p>جرّب بنفسك: اضغط الزر لتهزّ الفنجان كما يفعل الضيف المكتفي.</p><button class="btn" id="shakeBtn">هزّ الفنجان</button><p id="shakeMsg" class="result"></p></div></section>
+<section id="regions"><h2>أذواق المناطق</h2><div class="grid">
+<div class="card"><h3>نجد</h3><p>قهوة شقراء فاتحة، يغلب عليها الهيل والزعفران، وتُقدَّم مع التمر والكليجا.</p></div>
+<div class="card"><h3>الحجاز</h3><p>نكهات أغنى بالبهارات أحيانًا، مع حضور للقرنفل والزنجبيل في بعض البيوت.</p></div>
+<div class="card"><h3>الجنوب</h3><p>قهوة القشر الشهيرة في جازان وعسير، تُصنع من قشر البن مع الزنجبيل والبهارات.</p></div>
+<div class="card"><h3>الشمال والشرق</h3><p>توازنٌ بين التحميص والهيل، وتقديمٌ متوارث في المجالس والديوانيات.</p></div>
+</div><h3 style="text-align:center;margin-top:28px">مؤشر درجة التحميص</h3><p style="text-align:center">حرّك المؤشر لتتعرّف على درجات التحميص، وتذكّر أن القهوة السعودية تُفضَّل خفيفةً شقراء.</p><div style="text-align:center"><input type="range" id="roast" min="0" max="100" value="35" aria-label="درجة التحميص"><div class="meter"><i id="roastBar"></i></div><p id="roastMsg" class="result">تحميص خفيف ذهبي — هذا هو لون القهوة السعودية الأصيل.</p></div></section>
+<section id="brew"><h2>التحضير في ست خطوات</h2><ol>
+<li><b>التحميص:</b> حمّص حبوب البن تحميصًا خفيفًا حتى تذهب إلى اللون الذهبي.</li>
+<li><b>الطحن:</b> اطحن البن طحنًا خشنًا، وجهّز الهيل المطحون والزعفران.</li>
+<li><b>الغلي:</b> اغلِ الماء في الدلّة أو الإبريق، ثم أضف البن واتركه يغلي بهدوء دقائق.</li>
+<li><b>التنكيه:</b> أضف الهيل والبهارات، ودع القهوة تستقر حتى يترسّب البن.</li>
+<li><b>الزعفران:</b> ضع قليلًا من الزعفران في دلّة التقديم (المبهرة) وصبّ القهوة فوقه.</li>
+<li><b>التقديم:</b> قدّمها ساخنة في فناجين صغيرة بمقدار الثلث، مع التمر، وباليمين.</li>
+</ol></section>
+<section id="quiz" class="quiz"><h2>اختبار قصير</h2>
+<p><b>١. كم يُصبّ في فنجان الضيف عادةً؟</b></p><label><input type="radio" name="q1" value="0"> فنجان ممتلئ حتى الحافة</label><label><input type="radio" name="q1" value="1"> نحو ثلث الفنجان</label><label><input type="radio" name="q1" value="0"> نصف الفنجان تمامًا دائمًا</label>
+<p><b>٢. ماذا يعني هزّ الفنجان؟</b></p><label><input type="radio" name="q2" value="1"> اكتفيت، شكرًا</label><label><input type="radio" name="q2" value="0"> أريد فنجانًا أكبر</label><label><input type="radio" name="q2" value="0"> القهوة باردة</label>
+<p><b>٣. ما الذي يمنح القهوة لونها الذهبي الفاخر؟</b></p><label><input type="radio" name="q3" value="0"> السكر</label><label><input type="radio" name="q3" value="0"> الحليب</label><label><input type="radio" name="q3" value="1"> الزعفران والتحميص الخفيف</label>
+<p style="text-align:center"><button class="btn" id="quizBtn">اعرف نتيجتك</button></p><p id="quizMsg" class="result" style="text-align:center"></p></section>
+<p class="ground">سطح القمر هادئ… والقهوة جاهزة، والتمر بجانبها، والمجلس عامر بكم.</p>
+</main>
+<footer>@Layan_designed</footer>
+<script>
+let pours=0;const msgs=['صبّة أولى على القمر… أهلًا وسهلًا بك في المجلس.','فنجان ثانٍ، والنجوم تراقب بهدوء.','ثالثٌ على مهل، فالضيافة لا تُستعجل.','رابعٌ… ما زال في الدلّة متّسع للكرم.','خامسٌ، وقد صار القمر مجلسًا عامرًا.'];
+document.getElementById('pourBtn').onclick=()=>{pours++;document.getElementById('coffee').style.height=Math.min(34+pours*4,72)+'%';document.getElementById('pourMsg').textContent=msgs[Math.min(pours-1,msgs.length-1)];const f=document.getElementById('finjan');f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake')};
+document.getElementById('shakeBtn').onclick=()=>{const f=document.getElementById('finjan');f.scrollIntoView({behavior:'smooth',block:'center'});f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');document.getElementById('shakeMsg').textContent='هززتَ الفنجان… فهم المُضيف أنك اكتفيت، وقال: دايم عزّك.'};
+const roast=document.getElementById('roast');roast.oninput=()=>{const v=+roast.value;document.getElementById('roastBar').style.width=v+'%';document.getElementById('roastMsg').textContent=v<25?'تحميص خفيف جدًّا — نكهة عشبية رقيقة.':v<55?'تحميص خفيف ذهبي — هذا هو لون القهوة السعودية الأصيل.':v<80?'تحميص متوسط — مرارة أوضح ولون أغمق.':'تحميص غامق — بعيد عن طابع القهوة السعودية الشقراء.'};
+document.getElementById('quizBtn').onclick=()=>{let s=0;['q1','q2','q3'].forEach(q=>{const c=document.querySelector('input[name='+q+']:checked');if(c)s+=+c.value});document.getElementById('quizMsg').textContent='نتيجتك: '+s+' من ٣ — '+(s===3?'ممتاز! أنت ضيفٌ يعرف أصول المجلس القمري.':s===2?'أحسنت! بقي القليل لتصبح من أهل المجلس.':'لا بأس، أعد قراءة الطقوس ثم جرّب من جديد. دايم عزّك!')};
+</script>
+</body>
+</html>
